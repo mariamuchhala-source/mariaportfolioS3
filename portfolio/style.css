@@ -1,0 +1,143 @@
+/* ===== BASIC SETUP ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:#2b2b2b;background:#fff;line-height:1.5}
+a{color:inherit;text-decoration:none}
+section{scroll-margin-top:66px}
+
+/* ===== PLACEHOLDER BOXES (replace with real <img> later) ===== */
+.ph{width:100%;aspect-ratio:var(--r,4/3);background:#e4e4e4;border:2px dashed #999;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;color:#666;padding:8px}
+.ph::after{content:attr(data-file)}
+img{display:block;width:100%;height:auto}
+
+/* ===== NAVBAR ===== */
+.nav{position:sticky;top:0;z-index:10;height:66px;background:#000;display:flex;justify-content:flex-end;align-items:center;gap:28px;padding-right:56px}
+.nav a{width:146px;padding:9px 0;background:#fff;color:#000;border-radius:8px;text-align:center;font:15px Arial,sans-serif;transition:.2s}
+.nav a:hover{background:#000000;color:#fff}
+
+/* ===== HERO ===== */
+.hero{height:516px;display:flex;justify-content:center;align-items:center}
+.hero-inner{position:relative;width:980px;height:430px}
+.portrait{position:absolute;left:0;top:0;width:290px}
+.tools{position:absolute;left:8px;top:372px;display:flex;gap:4px}
+.tools span{width:42px;height:42px;border-radius:10px;background:#000;color:#fff;font-weight:600;font-size:18px;display:flex;align-items:center;justify-content:center;transform:rotate(-8deg)}
+.tools span:nth-child(even){transform:rotate(7deg)}
+.bubble{position:absolute;background:#000;color:#fff;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
+.bubble::after{content:"";position:absolute;bottom:-8px;left:18%;width:22px;height:20px;background:#000;clip-path:polygon(0 0,100% 0,0 100%)}
+.bubble b{font-weight:600}
+.bubble i{font-size:13px;font-weight:300}
+.bubble:hover{transform:scale(1.15) rotate(-5deg)}
+.b-en{left:225px;top:17px;width:137px;height:106px}.b-en b{font-size:24px}.b-en i{font-size:16px}
+.b-gu{left:358px;top:68px;width:92px;height:74px}.b-gu b{font-size:15px}
+.b-hi{left:270px;top:125px;width:88px;height:70px}.b-hi b{font-size:15px}
+.i-can{position:absolute;left:377px;top:30px;font-weight:600;font-size:18px}
+.arrow{position:absolute;left:285px;top:205px;width:100px}
+.hero h1{position:absolute;left:410px;top:148px;width:570px;font-size:40px;font-weight:700;line-height:1.15;color:#333}
+
+/* ===== MOVING BLACK STRIP ===== */
+.strip{background:#000;color:#fff;overflow:hidden;white-space:nowrap;padding:8px 0}
+.track{display:inline-flex;animation:scroll 28s linear infinite}
+.track span{font-size:34px;font-weight:600;text-transform:uppercase;padding-right:24px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ===== MY PROJECTS (scattered numbers) ===== */
+.projects{position:relative;width:1000px;max-width:100%;height:520px;margin:100px auto 0}
+.projects h2{position:absolute;left:0;right:0;top:150px;text-align:center;font:800 120px 'Open Sans',sans-serif;letter-spacing:.12em;color:#b0b0b0;white-space:nowrap}
+.pl{position:absolute;transform:translateX(-50%);text-align:center;color:#000000;font-weight:600;font-size:28px;line-height:1.15;transition:.25s;z-index:2}
+.pl em{display:block;font:800 72px/1.05 'Open Sans',sans-serif;font-style:normal}
+.pl:hover{color:rgb(84, 84, 84);transform:translateX(-50%) scale(1.1)}
+.pl.p1{left:15%;top:260px}.pl.p2{left:36%;top:70px}.pl.p3{left:61%;top:260px}.pl.p4{left:84%;top:97px}
+
+/* ===== PROJECT PAGES ===== */
+.project{border-top:1px solid #333}
+.p-head{display:grid;grid-template-columns:1fr 24%;min-height:430px}
+.p-head>div:first-child{padding:60px 60px 40px}
+.p-head h2{font-size:96px;font-weight:700;line-height:1.05;color:#2d2d2d}
+.p-head h3{font-size:30px;font-weight:400;margin:40px 0 24px;line-height:1.3}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pills span{background:#ccc;border-radius:20px;padding:3px 14px;font-size:13px}
+.p-head .ph{height:100%;aspect-ratio:auto}
+.block{padding:50px 60px;border-top:1px solid #ccc}
+.block h4{font-size:22px;font-weight:600;margin-bottom:14px}
+.block p{max-width:900px;margin-bottom:12px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.sw{display:flex;gap:12px;margin-bottom:14px;font-size:13px}
+.sw .dot{flex:none;width:90px;height:35px;border-radius:25px;border:1px }
+.aa{font-size:44px;font-weight:500;line-height:1;margin-right:10px}
+.ty{display:flex;align-items:center;margin-bottom:14px;font-size:13px}
+/* ===== PROJECT 01 TYPOGRAPHY SPECIMEN ===== */
+.type-spec{display:flex;align-items:center;gap:28px}
+.type-aa{display:flex;flex-direction:column;gap:6px;line-height:1}
+.type-aa span{font-size:52px}
+.type-aa span:nth-child(1){font-weight:900}
+.type-aa span:nth-child(2){font-weight:700}
+.type-aa span:nth-child(3){font-weight:600}
+.type-aa span:nth-child(4){font-weight:400}
+.type-name{font-size:56px;font-weight:400;line-height:1.1;margin-bottom:14px}
+.type-spec p{margin:0}
+.type-alpha{font-size:17px;margin-bottom:22px !important}
+.type-why{font-size:17px}
+.type-why b{font-weight:600;font-size:18px}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.stages b,.insights b{display:block;margin-bottom:4px}
+.stages p{font-size:14px;margin:0}
+.insights{display:flex;flex-wrap:wrap;gap:10px}
+.insights span{background:#eee;border-radius:20px;padding:4px 16px;font-size:14px}
+.spread{position:relative;margin:26px 0 0 70px;width:300px;aspect-ratio:2/1;background:#fefcd8;border:1px solid #333}
+.spread::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid #333}
+.spread span{position:absolute;font-size:12px;white-space:nowrap}
+.spread .w{top:-20px;left:50%;transform:translateX(-50%)}
+.spread .h{right:-42px;top:50%}
+.spec{font-size:13px;margin-top:10px}
+.titled>div{margin-bottom:18px}
+.titled h5{font-size:14px;font-weight:500;border-bottom:1px solid #333;margin-bottom:8px;padding-bottom:2px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px 30px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 30px;margin-top:20px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.cap{font-size:14px;margin-top:6px;text-align:center}
+.grey{background:#b3b3b3}
+.grey h4{font-size:44px;font-weight:600;margin-bottom:24px;color:#111}
+.out{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end}
+.out .ph{width:auto}
+.tag{position:relative}
+.tag small{position:absolute;right:-8px;top:-26px;font-size:16px;font-weight:500}
+
+/* ===== OTHER PROJECTS + CONTACT ===== */
+.contact{display:flex;justify-content:space-between;align-items:center;gap:40px;padding-right:50px}
+.contact .ph{width:29%;flex:none}
+.contact div{text-align:right;font-size:40px;line-height:1.4}
+.contact h2{font-size:80px;font-weight:600;color:#888;margin-bottom:10px}
+.contact b{font-size:40px}
+
+.posters-head{min-height:0;grid-template-columns:1fr}
+.posters-head>div:first-child{padding-bottom:0}
+.posters-block{border-top:none;padding-top:20px}
+
+/* ===== PROJECT 01: THREE-COLUMN ROW ===== */
+.block.cols3{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+
+/* typography scaled to fit a narrower column */
+.block.cols3 .type-spec{gap:18px}
+.block.cols3 .type-aa span{font-size:40px}
+.block.cols3 .type-name{font-size:38px}
+.block.cols3 .type-alpha,.block.cols3 .type-why{font-size:14px}
+.block.cols3 .type-why b{font-size:15px}
+
+/* layout visual aligned with its text */
+/* layout: image on the left, text on the right */
+.layout-row{display:flex;align-items:center;gap:16px}
+.layout-row img{flex:0 0 58%;width:58%;height:auto}
+.layout-row .spec{margin:0;font-size:14px}
+/* ===== PHONE / SMALL SCREENS ===== */
+/* ===== FOUR-COLUMN ROW ===== */
+.block.cols4{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+@media (max-width:1000px){
+     .block.cols4{grid-template-columns:1fr}
+     .block.cols3{grid-template-columns:1fr}
+ .hero-inner{zoom:.6}.projects{zoom:.6}
+ .p-head,.cols,.stages,.g2,.g3,.g4{grid-template-columns:1fr}
+ .p-head h2{font-size:56px}.block,.p-head>div:first-child{padding:30px 22px}
+ .nav{padding-right:10px;gap:8px}.nav a{width:90px}
+ .contact{flex-direction:column;padding:20px}.contact .ph{width:60%}
+}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.bubble{transition:none}}
