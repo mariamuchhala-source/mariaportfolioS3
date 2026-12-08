@@ -137,6 +137,38 @@ img{display:block;width:100%;height:auto}
 /* hero image fills the header height without stretching */
 .p-head>img{width:100%;height:100%;object-fit:cover;object-position:center top}
 @media (max-width:1000px){
+    /* ===== PHONE FIXES: home, my projects, contact (keep at the very bottom) ===== */
+@media (max-width:1000px){
+ body{overflow-x:hidden}
+
+ /* HOME: same composition, scaled to fit, with the headline below it */
+ .hero{height:auto;display:block;padding:24px 0 0}
+ .hero-inner{width:460px;height:auto;margin:0 auto;zoom:1.2}
+ .hero-inner>img{width:392px !important;margin:0 !important}
+ .arrow{display:none}
+ .hero h1{position:static;width:auto;margin-top:16px;padding:0 8px;font-size:34px;text-align:center}
+
+ /* MY PROJECTS: heading, then 01 to 04 stacked in order */
+ .projects{zoom:1;width:100%;height:auto;margin:40px 0;padding:0 20px;display:flex;flex-direction:column;align-items:center;gap:34px}
+ .projects h2{position:static;order:0;font-size:8.8vw;letter-spacing:.1em}
+ .projects .pl{position:static;transform:none;display:flex;flex-direction:column;align-items:center;font-size:22px}
+ .projects .pl em{order:-1;font-size:56px}
+ .projects .pl:hover{transform:scale(1.05)}
+ .projects .p1{order:1}
+ .projects .p2{order:2}
+ .projects .p3{order:3}
+ .projects .p4{order:4}
+
+ /* CONTACT: stacked and centred, with readable text */
+ .contact{flex-direction:column;padding:30px 20px;gap:24px}
+ .contact img{width:70% !important;max-width:420px}
+ .contact div{text-align:center;font-size:18px}
+ .contact h2{font-size:44px}
+ .contact b{font-size:22px}
+ .contact a{overflow-wrap:anywhere}
+}
+@media (max-width:560px){.hero-inner{zoom:.9}}
+@media (max-width:420px){.hero-inner{zoom:.72}}
      .p-head>img{height:auto}
      .block.zine-row{flex-direction:column}
  .zine-row .zl img,.zine-row .zt img{width:100%}
