@@ -16,6 +16,7 @@ img{display:block;width:100%;height:auto}
 .nav a:hover{background:#000000;color:#fff}
 
 /* ===== HERO ===== */
+
 .hero{height:516px;display:flex;justify-content:center;align-items:center}
 .hero-inner{position:relative;width:980px;height:430px}
 .portrait{position:absolute;left:0;top:0;width:290px}
@@ -181,3 +182,33 @@ img{display:block;width:100%;height:auto}
  .contact{flex-direction:column;padding:20px}.contact .ph{width:60%}
 }
 @media (prefers-reduced-motion:reduce){.track{animation:none}.bubble{transition:none}}
+
+/* ===== GRID BACKGROUND (home section only) ===== */
+.hero{
+  background-color:#fff;
+  background-image:
+    linear-gradient(#cfcfcf 1px, transparent 1px),
+    linear-gradient(90deg, #cfcfcf 1px, transparent 1px);
+  background-size:70px 70px;
+}
+@media (max-width:600px){
+  .hero{background-size:45px 45px}
+}
+
+/* ===== GRID FILLS HOME FROM NAVBAR TO STRIP ===== */
+body>br{display:none}
+@media (min-width:1001px){
+  .hero{height:636px;align-items:flex-start;padding-top:67px}
+}
+@media (max-width:1000px){
+  .hero{padding-bottom:30px}
+}
+
+/* ===== PHONE: fix "I can speak" ===== */
+@media (max-width:1000px){
+  .i-can{left:360px;top:30px;font-size:15px;white-space:nowrap}
+}
+/* ===== PHONE: no grid background on home ===== */
+@media (max-width:1000px){
+  .hero{background-image:none}
+}
